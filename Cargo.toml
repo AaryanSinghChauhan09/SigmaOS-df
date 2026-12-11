@@ -1,0 +1,24 @@
+[package]
+name = "sigmaos-df"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS df — report file system disk space usage"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_df"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "df"
+path = "src/main.rs"
+
+[dependencies]
+rustix = { version = "1", features = ["fs"] }
+
+[dev-dependencies]
+pretty_assertions = "1.4"
