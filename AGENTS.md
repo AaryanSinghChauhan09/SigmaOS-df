@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - df(1)-compatible filesystem disk-space reporter
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-df-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
