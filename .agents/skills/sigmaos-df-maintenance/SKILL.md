@@ -1,6 +1,6 @@
 ---
 name: sigmaos-df-maintenance
-description: Maintain SigmaOS-df (system): df(1)-compatible filesystem disk-space reporter
+description: "Maintain SigmaOS-df (system): df(1)-compatible filesystem disk-space reporter"
 ---
 
 # SigmaOS-df Maintenance & Parity Skill
