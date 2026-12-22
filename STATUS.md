@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  df
+- Provides:  `df`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
