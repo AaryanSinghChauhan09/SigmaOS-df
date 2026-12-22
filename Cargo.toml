@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS df — report file system disk space usage"
+description = "df(1)-compatible filesystem disk-space reporter"
 license = "GPL-3.0-or-later"
 publish = false
 
